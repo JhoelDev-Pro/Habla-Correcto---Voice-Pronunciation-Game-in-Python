@@ -94,7 +94,8 @@ for round_number in range(rounds):
 
     input("Presiona ENTER para grabar...")
 
-    print("Grabando...")
+    print("🎤 Speak Correctly iniciado")
+    print("🗣 Habla claramente al micrófono...")
 
     recording = sd.rec(
         int(duration * sample_rate),
